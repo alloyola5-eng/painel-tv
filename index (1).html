@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TV Indoor — Painel</title>
+<style>
+  :root{--bg:#0b1220;--card:#111a2e;--line:#1a2640;--tx:#e2e8f0;--mut:#94a3b8;--br:#22d3ee;--ok:#34d399;--er:#f87171}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,sans-serif}
+  a{color:var(--br);text-decoration:none}
+  .center{min-height:100vh;display:grid;place-items:center;padding:16px;text-align:center}
+  header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+  header b{color:var(--br);font-size:18px}
+  nav{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+  nav a{padding:6px 12px;border-radius:8px;color:#cbd5e1}
+  nav a.on{background:var(--br);color:#0b1220;font-weight:600}
+  main{padding:16px;max-width:1100px;margin:0 auto}
+  h1{font-size:20px;margin:4px 0 16px}
+  h2{font-size:14px;color:#cbd5e1;margin:0 0 10px}
+  .grid{display:grid;gap:12px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  @media(min-width:700px){.g4{grid-template-columns:repeat(4,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .stat small{display:block;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+  .stat b{font-size:24px;color:var(--br)}
+  input,select{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit;margin-bottom:8px}
+  input:focus,select:focus{outline:none;border-color:var(--br)}
+  button{background:var(--br);color:#0b1220;border:0;border-radius:8px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
+  button:disabled{opacity:.5}
+  button.link{background:none;color:var(--br);padding:0;font-weight:400}
+  button.del{background:none;color:var(--er);padding:0;font-weight:400}
+  .row{display:flex;gap:8px;align-items:flex-start}.row>*{flex:1}.row>button{flex:0 0 auto}
+  .notice{padding:10px 12px;border-radius:8px;font-size:14px;margin:0 0 12px}
+  .ok{background:#34d3991a;color:var(--ok)}.err{background:#f871711a;color:var(--er)}
+  .mut{color:var(--mut);font-size:12px}
+  .badge{font-size:12px;padding:2px 8px;border-radius:99px;white-space:nowrap}
+  .b-on{background:#34d3991a;color:var(--ok)}.b-off{background:#f871711a;color:var(--er)}.b-wait{background:#fbbf241a;color:#fbbf24}
+  .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+  ul{list-style:none;margin:0;padding:0}li{padding:6px 0;border-top:1px solid var(--line);font-size:14px}li:first-child{border:0}
+  .auth{width:100%;max-width:360px;text-align:left}
+</style>
+</head>
+<body>
+<div id="app"><div class="center">Carregando…</div></div>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
